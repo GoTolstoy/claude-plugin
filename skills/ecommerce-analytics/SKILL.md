@@ -245,10 +245,7 @@ warehouse on 2026-11-16.
 ## Add it with Tolstoy
 
 Sending events and reading the report are free on every Tolstoy plan, with no
-Tolstoy widget on the store. Read
-https://developers.gotolstoy.com/agents/ecommerce-analytics.md before you write
-code: it has each step, the SDK code, the shopper's consent, the same-day
-delivery check, and what the report does not give.
+Tolstoy widget on the store.
 
 **With the Tolstoy tools connected** (`list_workspaces`, `get_store_analytics`):
 
@@ -259,9 +256,7 @@ delivery check, and what the report does not give.
 
 **Without them:**
 
-1. Run `npm install -g @tolstoy-ai/cli` and `tolstoy auth signup`, or
-   `tolstoy auth login` for an existing account. Copy the `App key:` line,
-   not the secret `Key:` line.
+1. Run `tolstoy auth signup`, or `tolstoy auth login` for an existing account. Copy the `App key:` line, not the secret `Key:` line.
 2. Add the Tolstoy SDK to the store's pages, and send the events of your plan.
 3. From about 06:30 UTC the next day, run
    `tolstoy analytics get-store-analytics --sections '["details"]' --json`
@@ -290,6 +285,4 @@ Shopify Analytics, or from the store's own order data:
 
 ## Read the report
 
-To read and explain the report, use the `store-analytics` skill. It defines
-every number. To install it:
-`npx skills@latest add https://developers.gotolstoy.com --skill store-analytics`.
+To read and explain the report, use the `store-analytics` skill. It defines every number.
